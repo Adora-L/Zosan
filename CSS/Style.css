@@ -1,3 +1,8 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=BJCree:wght@400;500;600;700&family=Lexend+Deca:wght@100..900&display=swap');
+
+
 /* 
   Variáveis para cores:
   --fundo-principal
@@ -7,3 +12,107 @@
   --destaque-inverso
   --fundo-card
 */
+
+:root {
+  --fundo-principal: rgb(245, 245, 243);
+  --texto: rgb(0, 0, 0);
+  --texto-inverso: rgb(255, 255, 255);
+  --destaque: rgb(238, 163, 0);
+  --destaque-inverso: rgb(255, 215, 128);
+  --destaque-Z: rgb(130, 235, 130);
+  --fundo-card: rgb(255, 255, 255);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--fundo-principal);
+  font-family: "Lexend Deca", sans-serif;
+  line-height: 1.5em;
+  color: var(--texto);
+}
+
+header {
+  background-color: var(--destaque);
+  color: var(--texto);
+  padding: 10px;
+  display: flex;
+  justify-content: flex-end;
+  align-content: center;
+}
+
+nav#menu ul{
+  list-style: none;
+  display: flex;
+  gap: 3px;
+}
+
+nav#menu a {
+  text-decoration: none;
+  color: var(--texto-inverso);
+  font-weight: bolder;
+  padding: 12px 12px 15px;
+  border-radius: 5px;
+  transition: background-color 0.5s, color 0.5s;
+}
+
+nav#menu a:hover {
+  background-color: var(--destaque-inverso);
+  color: var(--destaque);
+}
+
+main {
+  display: grid;
+  grid-template-columns: auto 90vw auto;
+  grid: 10px;
+  margin-top: 20px;
+}
+
+section#ficha {
+  background-color: var(--fundo-card);
+  padding: 20px;
+  border-radius: 8px;
+  grid-column: 2;
+}
+
+section#ficha img.foto {
+  width: 200px;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  overflow: hidden;
+  border-radius: 50%;
+  border: 5px solid var(--fundo-card);
+  outline: 5px solid var(--destaque);
+  display: block;
+  margin: auto;
+  margin-bottom: 15px;
+}
+
+section#ficha h1 {
+  color: var(--destaque);
+  margin: 15px 0;
+  font-size: 1.5em;
+  text-align: center;
+}
+
+div#social {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.6em;
+  gap: 1em;
+  margin-top: 15px;
+}
+
+div#social a{
+  color: var(--destaque);
+  transition: 0.5s;
+}
+
+div#social a:hover{
+  color: var(--destaque-inverso);
+}
